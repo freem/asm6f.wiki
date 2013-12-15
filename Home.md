@@ -7,7 +7,7 @@ New features of ASM6f compared to stock ASM6:
 * FCEUX-compatible `.nl` file export, taken from [sonder's fork](http://forums.nesdev.com/viewtopic.php?f=2&t=9276&start=15#p117042) of ASM6.
 
 ## Usage ##
-`asm6 [-options] sourcefile [outputfile] [listfile]`
+`asm6f [-options] sourcefile [outputfile] [listfile]`
 
 ### Options ###
 * `-?` Show help
