@@ -1,5 +1,5 @@
 # ASM6f #
-Yet another fork of [loopy's ASM6](https://home.comcast.net/~olimar/NES/). This one is based on version 1.6.
+Yet another fork of [loopy's ASM6](http://3dscapture.com/NES/). This one is based on version 1.6.
 
 ## Features ##
 New features of ASM6f compared to stock ASM6:
@@ -16,11 +16,13 @@ New features of ASM6f compared to stock ASM6:
 * `-d<name>` Define a symbol and make it equal to 1
 * `-q` Quiet mode; suppress all output unless there's an error
 * `-n` Export FCEUX-compatible .nl files
+* `-f` Export Lua symbol file
+* `-c` Export .cdl for use with FCEUX/Mesen
+* `-m` Export Mesen-compatible label file (.mlb)
 
 The default value for `[outputfile]` is `<sourcefile>.bin`, and the default for `[listfile]` is `<sourcefile>.lst`. `.nl` files are exported per PRG bank, as well as one for the RAM region.
 
 ## Future Plans ##
 * Add an `undef` command?
-* Add `ignorenl` and `endinl` commands to selectively ignore exporting defines when using `-n`.
 * Add a `-d<name>=<value>` option to set symbols to a specified value.
 * Add CA65 debugging format for NintendulatorDX usage.
